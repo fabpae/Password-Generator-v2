@@ -108,5 +108,5 @@ Die Anwendung trennt Konfiguration und Ausgabe strikt in zwei Ansichten (`PageSe
 1. **uFBT einrichten:** Installiere das offizielle Flipper Zero Microbuild Tool (`ufbt`) gemäß der Flipper-Dokumentation[cite: 5].
 2. **Repository klonen:**
    ```bash
-   git clone <URL-DEINES-REPOSITORIES>
+  git clone https://github.com/fabpae/Password-Generator-v2.git
    cd flipper-password-generator-v2
