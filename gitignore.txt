@@ -1,0 +1,13 @@
+# uFBT & Flipper Build-Artefakte
+build/
+dist/
+.ufbt/
+*.fap
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/

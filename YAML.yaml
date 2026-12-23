@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check required files
+        run: |
+          for f in application.fam password_generator_v2.c password_generator_v2_icon.png README.md LICENSE assets/ui-preview.svg; do
+            test -f "$f" || { echo "Missing $f"; exit 1; }
+          done
+      - name: Basic C & manifest sanity checks
+        run: |
+          grep -q 'entry_point="password_generator_app"' application.fam
+          grep -q 'furi_hal_random_get' password_generator_v2.c

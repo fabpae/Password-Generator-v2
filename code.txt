@@ -1,0 +1,13 @@
+flipper-password-generator-v2/
+├── .github/
+│   └── workflows/
+│       └── ci.yml
+├── assets/
+│   ├── password_generator_v2_logo.png
+│   └── ui-preview.svg
+├── .gitignore
+├── LICENSE
+├── README.md
+├── application.fam
+├── password_generator_v2.c
+└── password_generator_v2_icon.png
